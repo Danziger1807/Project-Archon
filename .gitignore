@@ -1,0 +1,24 @@
+# 📦 Ignoruj folder vendor — instalowany przez Composer
+/vendor/
+
+# 🧪 Ignoruj pliki tymczasowe i logi
+*.log
+*.cache
+
+# 🧪 Ignoruj pliki tymczasowe systemowe / edytorów
+*.swp
+*.swo
+*.DS_Store
+*.bak
+*.tmp
+*~
+
+# 🧪 Ignoruj pliki środowiskowe
+.env
+
+# 📦 Ignoruj foldery zależności IDE (np. PHPStorm, VSCode)
+.idea/
+.vscode/
+
+# 💥 Ignoruj cache Twig (jeśli kiedyś włączysz)
+cache/

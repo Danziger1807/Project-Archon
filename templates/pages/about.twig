@@ -1,37 +1,21 @@
-<!DOCTYPE html>
-<html lang="pl">
-<head>
-  <meta charset="UTF-8">
-  <title>O nas</title>
-</head>
-<body>
+{% extends 'base.twig' %}
 
-  <header>
-    <h1>STOWARZYSZENIE POLAKÓW REPRESJOWANYCH PRZEZ III RZESZĘ</h1>
-    <nav>
-      <ul>
-        <li><a href="/contact.html">Kontakt</a></li>
-        <li><a href="/news.html">Aktualności</a></li>
-        <li><a href="/stories.html">Wirtualne archiwum</a></li>
-      </ul>
-    </nav>
-  </header>
+{% block title %}O nas{% endblock %}
 
-  <main>
-    <section>
-      <h2>Kim jesteśmy?</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nisl nec gravida tincidunt, metus lacus sodales risus, at fermentum turpis nisl ac magna. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.</p>
-    </section>
+{% block content %}
 
-    <section>
-      <h2>Nasza misja</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus non risus nec turpis congue facilisis. Curabitur ut elit nec magna convallis iaculis. Praesent sed nulla id neque placerat feugiat vel non enim.</p>
-    </section>
-     </main>
+<section>
+  <h2>Kim jesteśmy?</h2>
+  <p>
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nisl nec gravida tincidunt, metus lacus sodales risus, at fermentum turpis nisl ac magna. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.
+  </p>
+</section>
 
-  <footer>
-    <p>&copy; 2025 Stowarzyszenie polaków represjonowanych przez III rzeszę. Wszelkie prawa zastrzeżone.</p>
-  </footer>
+<section>
+  <h2>Nasza misja</h2>
+  <p>
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus non risus nec turpis congue facilisis. Curabitur ut elit nec magna convallis iaculis. Praesent sed nulla id neque placerat feugiat vel non enim.
+  </p>
+</section>
 
-</body>
-</html>
+{% endblock %}
