@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>{% block title %}Panel administratora{% endblock %}</title>
+</head>
+<body>
+  <header>
+    <h1>Panel administratora</h1>
+    <nav>
+      <ul>
+        <li><a href="{{ base_path }}/admin/dashboard">Strona główna</a></li>
+        <li><a href="{{ base_path }}/admin/users">Zarządzanie kontami</a></li>
+        <li><a href="{{ base_path }}/admin/users/add">Dodaj konto</a></li>
+        {# <li><a href="{{ base_path }}/admin/archive">Wirtualne archiwum</a></li> #}
+        {# <li><a href="{{ base_path }}/logout">Wyloguj</a></li> #}
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Panel admina</p>
+  </footer>
+</body>
+</html>

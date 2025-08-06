@@ -17,13 +17,7 @@ $twig = Twig::create(__DIR__ . '/../templates', ['cache' => false]);
 $twig->getEnvironment()->addGlobal('base_path', '/Project-Archon/public');
 $app->add(TwigMiddleware::create($app, $twig));
 
-$app->get('/', function (Request $request, Response $response) use ($twig) {
-    return $twig->render($response, 'home.twig', [
-        'title' => 'Welcome to Project Archon',
-        'message' => 'This is a sample application using Slim and Twig.'
-    ]);    
-});
-
 (require __DIR__ . '/../routes/pages.php')($app, $twig);
+(require __DIR__ . '/../routes/admin.php')($app, $twig);
 
 $app->run();
